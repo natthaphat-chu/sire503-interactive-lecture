@@ -43,6 +43,7 @@ An interactive Streamlit web application for learning fundamental machine learni
 
 2. **Install dependencies**
    ```bash
+   cd "Lab1 Basic ML Concepts"
    pip install -r requirements.txt
    ```
 
