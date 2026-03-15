@@ -134,26 +134,10 @@ The application includes comprehensive LaTeX equations for:
 - Side-by-side data point visualization
 - Accuracy comparison charts across different model configurations
 
-## 📸 Screenshots
-
-*Add screenshots of your application here to showcase the interface*
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is based on SIRE503 Lab 1 - Basic ML Concepts.
-
-## 🙏 Credits
+##  Credits
 
 Based on SIRE503 Lab 1 - Basic ML Concepts
 Original Colab notebook: https://colab.research.google.com/drive/1vl3Y1AdAirIASbZMuPYzzTJh5QNDcCaw
-
-## 📞 Support
-
-For questions or issues, please open an issue on the GitHub repository.
 
 ---
 
