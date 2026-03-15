@@ -37,7 +37,7 @@ An interactive Streamlit web application for learning fundamental machine learni
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sidataplus/sire503-interactive-lecture.git
    cd interactive_lecture
    ```
 
