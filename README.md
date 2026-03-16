@@ -1,10 +1,10 @@
-# SIRE503 Lab 1: Basic ML Concepts - Interactive Learning
+# SIRE503 Interactive Lectures
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.0%2B-red)](https://streamlit.io/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-An interactive Streamlit web application for learning fundamental machine learning concepts using **Logistic Regression**. No coding experience required—just experiment with interactive sliders and watch how the model reacts in real-time!
+Interactive Streamlit web applications for learning fundamental machine learning concepts. No coding experience required—just experiment with interactive sliders and watch how the models react in real-time!
 
 ## 🌟 Features
 
@@ -13,9 +13,11 @@ An interactive Streamlit web application for learning fundamental machine learni
 - **📚 Progressive Learning**: Start simple, gradually add complexity
 - **📝 Comprehensive Explanations**: Clear text descriptions with LaTeX mathematical equations
 - **🎨 Modern UI**: Clean, responsive interface with auto-hiding sidebar
-- **📊 Two-Column Layouts**: Side-by-side visualizations for better comparison
 
-## 📖 Learning Sections
+## 📚 Available Labs
+
+### Lab 1: Basic ML Concepts - Logistic Regression
+An interactive application for learning fundamental machine learning concepts using **Logistic Regression**.
 
 | Section | Description |
 |---------|-------------|
@@ -26,6 +28,18 @@ An interactive Streamlit web application for learning fundamental machine learni
 | **⚖️ Task 2: Regularization** | Learn how L2 regularization controls model complexity |
 | **🔍 Task 3: Model Selection** | Master grid search and hyperparameter tuning |
 | **🎓 Key Takeaways** | Summary of core concepts and golden rules of ML |
+
+### Lab 2: K-Means Clustering Explorer
+An interactive application to explore the **K-Means Clustering** algorithm.
+
+| Section | Description |
+|---------|-------------|
+| **🏠 Introduction** | Overview of unsupervised learning and clustering concepts |
+| **📊 Data Generation** | Create synthetic datasets with different cluster patterns |
+| **🎯 K-Means Algorithm** | Step-by-step visualization of the clustering process |
+| **📈 Cluster Evaluation** | Explore metrics like Silhouette Score and Elbow Method |
+| **🔍 Hyperparameter Tuning** | Find the optimal number of clusters (K) |
+| **🎓 Key Takeaways** | Summary of clustering concepts and best practices |
 
 ## 🚀 Installation
 
@@ -38,17 +52,25 @@ An interactive Streamlit web application for learning fundamental machine learni
 1. **Clone the repository**
    ```bash
    git clone https://github.com/sidataplus/sire503-interactive-lecture.git
-   cd interactive_lecture
+   cd sire503-interactive-lecture
    ```
 
 2. **Install dependencies**
    ```bash
-   cd "Lab1 Basic ML Concepts"
    pip install -r requirements.txt
    ```
 
-3. **Run the application**
+3. **Run a lab application**
+
+   **For Lab 1 (Basic ML Concepts):**
    ```bash
+   cd "Lab1 Basic ML Concepts"
+   streamlit run app.py
+   ```
+
+   **For Lab 2 (K-Means Clustering):**
+   ```bash
+   cd "Lab2 K-Means"
    streamlit run app.py
    ```
 
@@ -57,17 +79,18 @@ The application will open in your web browser at `http://localhost:8501`
 ## 📁 Project Structure
 
 ```
-interactive_lecture/
-├── app.py                      # Main Streamlit application
-├── requirements.txt            # Python dependencies
+sire503-interactive-lecture/
+├── requirements.txt            # Python dependencies for all labs
 ├── README.md                   # This file
-├── modules/
-│   ├── __init__.py             # Module initialization
-│   ├── data_generation.py      # PDFs, sampling functions, data visualization content
-│   ├── models.py               # PolynomialLogisticRegression class & task content
-│   └── visualizations.py       # Plotting functions (decision boundaries, accuracy plots)
-└── plans/
-    └── streamlit_app_architecture.md  # Architecture documentation
+├── Lab1 Basic ML Concepts/     # Lab 1: Logistic Regression
+│   ├── app.py                  # Main Streamlit application
+│   └── modules/
+│       ├── __init__.py         # Module initialization
+│       ├── data_generation.py  # PDFs, sampling functions, data visualization content
+│       ├── models.py           # PolynomialLogisticRegression class & task content
+│       └── visualizations.py   # Plotting functions (decision boundaries, accuracy plots)
+└── Lab2/                       # Lab 2: K-Means Clustering
+    └── app.py                  # Main Streamlit application
 ```
 
 ## 🎓 What You Will Learn
@@ -135,10 +158,21 @@ The application includes comprehensive LaTeX equations for:
 - Side-by-side data point visualization
 - Accuracy comparison charts across different model configurations
 
-##  Credits
+## 🛠️ Technical Details
 
-Based on SIRE503 Lab 1 - Basic ML Concepts
-Original Colab notebook: https://colab.research.google.com/drive/1vl3Y1AdAirIASbZMuPYzzTJh5QNDcCaw
+### Dependencies
+- **streamlit**: Web application framework
+- **numpy**: Numerical computing
+- **matplotlib**: Plotting and visualization
+- **scikit-learn**: Machine learning algorithms
+- **pandas**: Data manipulation (Lab 2)
+- **seaborn**: Statistical data visualization (Lab 2)
+
+## Credits
+
+Based on SIRE503 Course Materials
+- Lab 1: Basic ML Concepts - Logistic Regression
+- Lab 2: K-Means Clustering Explorer
 
 ---
 
