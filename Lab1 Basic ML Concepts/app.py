@@ -512,6 +512,7 @@ elif st.session_state.current_page == "📈 Task 1: Model Complexity":
         train_all_button = st.button("🚀 Train All Models", type="primary")
         
         st.markdown("### Select Degree to View")
+        selected_degree = 5  # Default value
         if st.session_state.task1_results:
             selected_degree = st.selectbox(
                 "Choose a degree to visualize:",
