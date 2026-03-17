@@ -348,21 +348,9 @@ elif st.session_state.current_page == "📊 Data Visualization":
     with col1:
         st.markdown("### Controls")
         
-        if st.session_state.data_generated:
-            st.markdown("### Data Info")
-            st.markdown(f"""
-            **Current Dataset:**
-            - Total samples: {len(st.session_state.X_train) + len(st.session_state.X_val) + len(st.session_state.X_test)}
-            - Training samples: {len(st.session_state.X_train)}
-            - Validation samples: {len(st.session_state.X_val)}
-            - Test samples: {len(st.session_state.X_test)}
-            """)
-            
-            st.info("""
-            💡 **Tip**: Data is automatically generated when you visit this page!
-            """)
-            
-        with col2:
+        generate_button = st.button("🔄 Generate New Data", type="primary")
+        
+        if generate_button or not st.session_state.data_generated:
             X_train, X_val, X_test, y_train, y_val, y_test = generate_data()
             st.session_state.X_train = X_train
             st.session_state.X_val = X_val
@@ -374,19 +362,35 @@ elif st.session_state.current_page == "📊 Data Visualization":
             st.session_state.task1_results = None
             st.session_state.task2_results = None
             st.session_state.task3_results = None
-            st.success("✅ Data generated successfully!")
         
-        # Plot training data
+        if st.session_state.data_generated:
+            st.markdown("### Data Info")
+            st.markdown(f"""
+            **Current Dataset:**
+            - Total samples: {len(st.session_state.X_train) + len(st.session_state.X_val) + len(st.session_state.X_test)}
+            - Training samples: {len(st.session_state.X_train)}
+            - Validation samples: {len(st.session_state.X_val)}
+            - Test samples: {len(st.session_state.X_test)}
+            """)
+            
+            st.info("""
+            💡 **Tip**: Click the button above to generate new random data!
+            """)
+    
+    with col2:
+        pass
+    
+    # Plot training data
         if st.session_state.data_generated:
             X_train = st.session_state.X_train
             y_train = st.session_state.y_train
             
             fig = plot_data_points(X_train, y_train, title='Training Data Points')
-            st.pyplot(fig)
+            st.pyplot(fig, use_container_width=True)
             plt.close()
             
-            # Also show validation and test data in two columns (80% screen width)
-            col_val, col_test = st.columns([0.4, 0.4])
+            # Also show validation and test data in two columns (full screen width)
+            col_val, col_test = st.columns([0.5, 0.5])
             
             with col_val:
                 fig_val = plot_data_points(
